@@ -1,0 +1,87 @@
+[
+  {
+    "society": "IEEE Circuits and Systems Society",
+    "journal": [
+      {
+        "label": "TCAS-I",
+        "match": "Transactions on Circuits and Systems I:"
+      },
+      {
+        "label": "TCAS-II",
+        "match": "Transactions on Circuits and Systems II:"
+      },
+      {
+        "label": "TBCAS",
+        "match": "Transactions on Biomedical Circuits and Systems"
+      },
+      {
+        "label": "OJCAS",
+        "match": "Open Journal of Circuits and Systems"
+      }
+    ],
+    "conference": [
+      {
+        "label": "ISCAS",
+        "match": "International Symposium on Circuits and Systems"
+      },
+      {
+        "label": "APCCAS",
+        "match": "APCCAS"
+      }
+    ]
+  },
+  {
+    "society": "IEEE Solid-State Circuits Society",
+    "journal": [
+      {
+        "label": "JSSC",
+        "match": "IEEE Journal of Solid-State Circuits"
+      },
+      {
+        "label": "SSC-L",
+        "match": "IEEE Solid-State Circuits Letters"
+      }
+    ],
+    "conference": [
+      {
+        "label": "ISSCC",
+        "match": "International Solid-State Circuits Conference"
+      },
+      {
+        "label": "VLSIC",
+        "match": "Symposium on VLSI Circuits"
+      },
+      {
+        "label": "CICC",
+        "match": "Custom Integrated Circuits Conference"
+      },
+      {
+        "label": "ESSERC",
+        "match": "European Solid-State"
+      },
+      {
+        "label": "A-SSCC",
+        "match": "Asian Solid-State Circuits Conference"
+      }
+    ]
+  },
+  {
+    "society": "IEEE Power Electronics Society",
+    "journal": [
+      {
+        "label": "TPEL",
+        "match": "Transactions on Power Electronics"
+      },
+      {
+        "label": "JESTPE",
+        "match": "Journal of Emerging and Selected Topics in Power Electronics"
+      }
+    ],
+    "conference": [
+      {
+        "label": "APEC",
+        "match": "Applied Power Electronics Conference"
+      }
+    ]
+  }
+]

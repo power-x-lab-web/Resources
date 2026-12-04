@@ -1,14 +1,5 @@
 [
   {
-    "id": "first-group-photo",
-    "title": "First Group Photo",
-    "date": "",
-    "priority": 0,
-    "url": "html/group-first-group-photo.html",
-    "order": 0,
-    "cover": "group-photos/first-group-photo-1-3330f7.jpg"
-  },
-  {
     "id": "iccc-2026",
     "title": "ICCC 2026",
     "date": "2026-10-10",
@@ -133,5 +124,14 @@
     "url": "html/group-peking-duck-gathering.html",
     "order": 14,
     "cover": "group-photos/peking-duck-gathering-1-9ba24d.jpg"
+  },
+  {
+    "id": "first-group-photo",
+    "title": "First Group Photo",
+    "date": "2024-11-07",
+    "priority": 3,
+    "url": "html/group-first-group-photo.html",
+    "order": 15,
+    "cover": "group-photos/first-group-photo-1-3330f7.jpg"
   }
 ]

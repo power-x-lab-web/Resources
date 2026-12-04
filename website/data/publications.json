@@ -1,20 +1,21 @@
 {
   "schema_version": "2.0",
-  "prepared_on": "2026-10-27",
+  "prepared_on": "2026-11-02",
   "status": "merged_for_website",
   "coverage_note": "Merged supplied IEEE_Xplore lists with prior sourced draft. Not certified as complete/current Google Scholar profile. Excluded uncertain author attribution and book chapter are retained separately.",
   "sort_order": "Books / Journal Articles / Conference Articles; year descending; title ascending within year",
   "counts": {
     "Books": 3,
-    "Journal Articles": 125,
-    "Conference Articles": 120
+    "Journal Articles": 131,
+    "Conference Articles": 122,
+    "Book Chapters": 6
   },
   "records": [
     {
       "id": "yan-lu-ea16917d22f3",
       "category": "Books",
       "type": "book",
-      "title": "Fully-Integrated Low-Dropout Regulators",
+      "title": "Fully Integrated Low Dropout Regulators",
       "author": "Mao, Xiangyu and Lu, Yan and Martins, Rui Paulo",
       "editor": "",
       "year": 2025,
@@ -110,8 +111,8 @@
       "volume": "",
       "number": "",
       "pages": "",
-      "doi": "10.17023/e9dx-zj75",
-      "url": "https://doi.org/10.17023/e9dx-zj75",
+      "doi": "10.1201/9781003339434",
+      "url": "https://doi.org/10.1201/9781003339434",
       "isbn": "9788793609402",
       "sources": [
         {
@@ -188,7 +189,7 @@
       "link_type": "doi"
     },
     {
-      "id": "yan-lu-6fbbf24fe977",
+      "id": "yan-lu-2026-JSSC1",
       "category": "Journal Articles",
       "type": "article",
       "title": "A 2.82–4.76 mV/LSB Ultra-High-Resolution and Wide-Range All-Digital Voltage Sensor at 2 GHz for Fast Droop Detection and Mitigation",
@@ -1278,6 +1279,46 @@
       "link_type": "doi"
     },
     {
+      "id": "yan-lu-56ad42d48b41",
+      "category": "Journal Articles",
+      "type": "article",
+      "title": "A Switched-Capacitor Single-Inductor Multiple-Output Dual-Path Hybrid DC-DC Converter With Path-Sharing Technique",
+      "author": "Li, Yang and Huang, Mo and Martins, Rui P. and Lu, Yan",
+      "editor": "",
+      "year": 2025,
+      "journal": "Electronics Letters",
+      "booktitle": "",
+      "publisher": "Institution of Engineering and Technology (IET)",
+      "volume": "61",
+      "number": "1",
+      "pages": "e70240",
+      "doi": "10.1049/ell2.70240",
+      "url": "https://doi.org/10.1049/ell2.70240",
+      "isbn": "",
+      "sources": [
+        {
+          "type": "cv",
+          "file": "Yan_LU_CV_202601.docx"
+        },
+        {
+          "type": "crossref",
+          "url": "https://api.crossref.org/works/10.1049/ell2.70240",
+          "accessed": "2026-11-02"
+        }
+      ],
+      "scholar_urls": [],
+      "notes": [],
+      "authors": [
+        "Li, Yang",
+        "Huang, Mo",
+        "Martins, Rui P.",
+        "Lu, Yan"
+      ],
+      "editors": [],
+      "date_precision": "year",
+      "link_type": "doi"
+    },
+    {
       "id": "yan-lu-dcee95b7852e",
       "category": "Journal Articles",
       "type": "article",
@@ -1844,76 +1885,38 @@
       "link_type": "doi"
     },
     {
-      "id": "yan-lu-cd853688938c",
+      "id": "yan-lu-cd214c9b205d",
       "category": "Journal Articles",
       "type": "article",
-      "title": "Guest Editorial 2023 Custom Integrated Circuits Conference",
-      "author": "Lu, Yan and Li, Shaolan",
+      "title": "Development and challenges of high-efficiency highly-integrated power management integrated circuits",
+      "author": "Lu, Yan and Qu, Wanyuan",
       "editor": "",
       "year": 2024,
-      "journal": "IEEE Journal of Solid-State Circuits",
+      "journal": "SCIENTIA SINICA Informationis",
       "booktitle": "",
-      "publisher": "",
-      "volume": "59",
-      "number": "3",
-      "pages": "651-652",
-      "doi": "10.1109/jssc.2023.3346068",
-      "url": "https://doi.org/10.1109/jssc.2023.3346068",
+      "publisher": "Science China Press., Co. Ltd.",
+      "volume": "54",
+      "number": "1",
+      "pages": "58",
+      "doi": "10.1360/ssi-2023-0338",
+      "url": "https://doi.org/10.1360/ssi-2023-0338",
       "isbn": "",
       "sources": [
         {
-          "type": "user_supplied_bibtex",
-          "file": "IEEE_Xplore/Journal_bibtex.txt",
-          "key": "10445391"
+          "type": "cv",
+          "file": "Yan_LU_CV_202601.docx"
         },
         {
           "type": "crossref",
-          "url": "https://api.crossref.org/works/10.1109/jssc.2023.3346068",
-          "accessed": "2026-10-27"
+          "url": "https://api.crossref.org/works/10.1360/ssi-2023-0338",
+          "accessed": "2026-11-02"
         }
       ],
       "scholar_urls": [],
       "notes": [],
       "authors": [
         "Lu, Yan",
-        "Li, Shaolan"
-      ],
-      "editors": [],
-      "date_precision": "year",
-      "link_type": "doi"
-    },
-    {
-      "id": "yan-lu-b38df053df03",
-      "category": "Journal Articles",
-      "type": "article",
-      "title": "Guest Editorial Introduction to the Special Section on the 2024 IEEE International Solid-State Circuits Conference (ISSCC)",
-      "author": "Hall, Drew A. and Lu, Yan and Maghari, Nima and Deng, Wei and Giannini, Vito",
-      "editor": "",
-      "year": 2024,
-      "journal": "IEEE Journal of Solid-State Circuits",
-      "booktitle": "",
-      "publisher": "",
-      "volume": "59",
-      "number": "12",
-      "pages": "3879-3883",
-      "doi": "10.1109/jssc.2024.3485320",
-      "url": "https://doi.org/10.1109/jssc.2024.3485320",
-      "isbn": "",
-      "sources": [
-        {
-          "type": "user_supplied_bibtex",
-          "file": "IEEE_Xplore/Journal_bibtex.txt",
-          "key": "10767262"
-        }
-      ],
-      "scholar_urls": [],
-      "notes": [],
-      "authors": [
-        "Hall, Drew A.",
-        "Lu, Yan",
-        "Maghari, Nima",
-        "Deng, Wei",
-        "Giannini, Vito"
+        "Qu, Wanyuan"
       ],
       "editors": [],
       "date_precision": "year",
@@ -1955,6 +1958,46 @@
         "Mao, Fangyu",
         "Lu, Yan",
         "Sawan, Mohamad"
+      ],
+      "editors": [],
+      "date_precision": "year",
+      "link_type": "doi"
+    },
+    {
+      "id": "yan-lu-6215ad60a025",
+      "category": "Journal Articles",
+      "type": "article",
+      "title": "Recent advancements in continuously scalable conversion-ratio switched-capacitor converter",
+      "author": "Huang, Mo and Wang, Yuanfei and Martins, Rui P. and Lu, Yan",
+      "editor": "",
+      "year": 2024,
+      "journal": "Journal of Semiconductors",
+      "booktitle": "",
+      "publisher": "IOP Publishing",
+      "volume": "45",
+      "number": "4",
+      "pages": "040203",
+      "doi": "10.1088/1674-4926/45/4/040203",
+      "url": "https://doi.org/10.1088/1674-4926/45/4/040203",
+      "isbn": "",
+      "sources": [
+        {
+          "type": "cv",
+          "file": "Yan_LU_CV_202601.docx"
+        },
+        {
+          "type": "crossref",
+          "url": "https://api.crossref.org/works/10.1088/1674-4926/45/4/040203",
+          "accessed": "2026-11-02"
+        }
+      ],
+      "scholar_urls": [],
+      "notes": [],
+      "authors": [
+        "Huang, Mo",
+        "Wang, Yuanfei",
+        "Martins, Rui P.",
+        "Lu, Yan"
       ],
       "editors": [],
       "date_precision": "year",
@@ -2503,40 +2546,6 @@
       "link_type": "doi"
     },
     {
-      "id": "yan-lu-e1d83a8678d6",
-      "category": "Journal Articles",
-      "type": "article",
-      "title": "Guest Editorial 2022 Custom Integrated Circuits Conference",
-      "author": "Sheikh, Farhana and Lu, Yan",
-      "editor": "",
-      "year": 2023,
-      "journal": "IEEE Journal of Solid-State Circuits",
-      "booktitle": "",
-      "publisher": "",
-      "volume": "58",
-      "number": "3",
-      "pages": "587-588",
-      "doi": "10.1109/jssc.2023.3236279",
-      "url": "https://doi.org/10.1109/jssc.2023.3236279",
-      "isbn": "",
-      "sources": [
-        {
-          "type": "user_supplied_bibtex",
-          "file": "IEEE_Xplore/Journal_bibtex.txt",
-          "key": "10051125"
-        }
-      ],
-      "scholar_urls": [],
-      "notes": [],
-      "authors": [
-        "Sheikh, Farhana",
-        "Lu, Yan"
-      ],
-      "editors": [],
-      "date_precision": "year",
-      "link_type": "doi"
-    },
-    {
       "id": "yan-lu-d5dcadec3da5",
       "category": "Journal Articles",
       "type": "article",
@@ -2829,6 +2838,46 @@
       "authors": [
         "Mao, Xiangyu",
         "Lu, Yan",
+        "Martins, Rui P."
+      ],
+      "editors": [],
+      "date_precision": "year",
+      "link_type": "doi"
+    },
+    {
+      "id": "yan-lu-a76ddba4d211",
+      "category": "Journal Articles",
+      "type": "article",
+      "title": "A switched-capacitor-assisted wireless power transfer system with regulating TX power and fast global loop",
+      "author": "Huang, Chenyu and Lu, Yan and Zhan, Chenchang and Martins, Rui P.",
+      "editor": "",
+      "year": 2022,
+      "journal": "Electronics Letters",
+      "booktitle": "",
+      "publisher": "Institution of Engineering and Technology (IET)",
+      "volume": "58",
+      "number": "12",
+      "pages": "477-479",
+      "doi": "10.1049/ell2.12496",
+      "url": "https://doi.org/10.1049/ell2.12496",
+      "isbn": "",
+      "sources": [
+        {
+          "type": "cv",
+          "file": "Yan_LU_CV_202601.docx"
+        },
+        {
+          "type": "crossref",
+          "url": "https://api.crossref.org/works/10.1049/ell2.12496",
+          "accessed": "2026-11-02"
+        }
+      ],
+      "scholar_urls": [],
+      "notes": [],
+      "authors": [
+        "Huang, Chenyu",
+        "Lu, Yan",
+        "Zhan, Chenchang",
         "Martins, Rui P."
       ],
       "editors": [],
@@ -3479,6 +3528,51 @@
       "link_type": "doi"
     },
     {
+      "id": "yan-lu-d5e3c773ebcc",
+      "category": "Journal Articles",
+      "type": "article",
+      "title": "Bird’s-eye view of analog and mixed-signal chips for the 21st century",
+      "author": "Martins, Rui P. and Mak, Pui‐In and Chan, Chi‐Hang and Yin, Jun and Zhu, Yan and Chen, Yong and Lu, Yan and Law, Man‐Kay and Sin, Sai‐Weng",
+      "editor": "",
+      "year": 2021,
+      "journal": "International Journal of Circuit Theory and Applications",
+      "booktitle": "",
+      "publisher": "Wiley",
+      "volume": "49",
+      "number": "3",
+      "pages": "746-761",
+      "doi": "10.1002/cta.2958",
+      "url": "https://doi.org/10.1002/cta.2958",
+      "isbn": "",
+      "sources": [
+        {
+          "type": "cv",
+          "file": "Yan_LU_CV_202601.docx"
+        },
+        {
+          "type": "crossref",
+          "url": "https://api.crossref.org/works/10.1002/cta.2958",
+          "accessed": "2026-11-02"
+        }
+      ],
+      "scholar_urls": [],
+      "notes": [],
+      "authors": [
+        "Martins, Rui P.",
+        "Mak, Pui‐In",
+        "Chan, Chi‐Hang",
+        "Yin, Jun",
+        "Zhu, Yan",
+        "Chen, Yong",
+        "Lu, Yan",
+        "Law, Man‐Kay",
+        "Sin, Sai‐Weng"
+      ],
+      "editors": [],
+      "date_precision": "year",
+      "link_type": "doi"
+    },
+    {
       "id": "yan-lu-529e3f6e7342",
       "category": "Journal Articles",
       "type": "article",
@@ -3524,6 +3618,46 @@
         "Ki, Wing-Hung",
         "Mok, Philip K. T.",
         "Lu, Yan"
+      ],
+      "editors": [],
+      "date_precision": "year",
+      "link_type": "doi"
+    },
+    {
+      "id": "yan-lu-bc0253fdc368",
+      "category": "Journal Articles",
+      "type": "article",
+      "title": "Constrained minimization of switched capacitor converter equivalent resistance by adjusting transistor sizes and duty cycles",
+      "author": "Mustafa, Yerzhan and Yin, Han and Lu, Yan and Ruderman, Alex",
+      "editor": "",
+      "year": 2021,
+      "journal": "Microelectronics Journal",
+      "booktitle": "",
+      "publisher": "Elsevier BV",
+      "volume": "112",
+      "number": "",
+      "pages": "105061",
+      "doi": "10.1016/j.mejo.2021.105061",
+      "url": "https://doi.org/10.1016/j.mejo.2021.105061",
+      "isbn": "",
+      "sources": [
+        {
+          "type": "cv",
+          "file": "Yan_LU_CV_202601.docx"
+        },
+        {
+          "type": "crossref",
+          "url": "https://api.crossref.org/works/10.1016/j.mejo.2021.105061",
+          "accessed": "2026-11-02"
+        }
+      ],
+      "scholar_urls": [],
+      "notes": [],
+      "authors": [
+        "Mustafa, Yerzhan",
+        "Yin, Han",
+        "Lu, Yan",
+        "Ruderman, Alex"
       ],
       "editors": [],
       "date_precision": "year",
@@ -3910,6 +4044,47 @@
       "link_type": "doi"
     },
     {
+      "id": "yan-lu-4644b4e1eb9a",
+      "category": "Journal Articles",
+      "type": "article",
+      "title": "A switched-capacitor power converter with unequal duty cycle for ripple reduction and efficiency improvement",
+      "author": "Wu, Yulun and Mustafa, Yerzhan and Lu, Yan and Ruderman, Alex and Martins, Rui P.",
+      "editor": "",
+      "year": 2020,
+      "journal": "Microelectronics Journal",
+      "booktitle": "",
+      "publisher": "Elsevier BV",
+      "volume": "104",
+      "number": "",
+      "pages": "104888",
+      "doi": "10.1016/j.mejo.2020.104888",
+      "url": "https://doi.org/10.1016/j.mejo.2020.104888",
+      "isbn": "",
+      "sources": [
+        {
+          "type": "cv",
+          "file": "Yan_LU_CV_202601.docx"
+        },
+        {
+          "type": "crossref",
+          "url": "https://api.crossref.org/works/10.1016/j.mejo.2020.104888",
+          "accessed": "2026-11-02"
+        }
+      ],
+      "scholar_urls": [],
+      "notes": [],
+      "authors": [
+        "Wu, Yulun",
+        "Mustafa, Yerzhan",
+        "Lu, Yan",
+        "Ruderman, Alex",
+        "Martins, Rui P."
+      ],
+      "editors": [],
+      "date_precision": "year",
+      "link_type": "doi"
+    },
+    {
       "id": "yan-lu-91633d242f19",
       "category": "Journal Articles",
       "type": "article",
@@ -4198,6 +4373,46 @@
         "Mo, Bing",
         "Lu, Yan",
         "Chen, Dihu"
+      ],
+      "editors": [],
+      "date_precision": "year",
+      "link_type": "doi"
+    },
+    {
+      "id": "yan-lu-b13fdf318ede",
+      "category": "Journal Articles",
+      "type": "article",
+      "title": "Preface to the Special Issue on Advanced Analog and Mixed-Mode Integrated Circuits",
+      "author": "Chi, Baoyong and Sun, Nan and Liu, Liyuan and Lu, Yan",
+      "editor": "",
+      "year": 2020,
+      "journal": "Journal of Semiconductors",
+      "booktitle": "",
+      "publisher": "IOP Publishing",
+      "volume": "41",
+      "number": "11",
+      "pages": "110101",
+      "doi": "10.1088/1674-4926/41/11/110101",
+      "url": "https://doi.org/10.1088/1674-4926/41/11/110101",
+      "isbn": "",
+      "sources": [
+        {
+          "type": "cv",
+          "file": "Yan_LU_CV_202601.docx"
+        },
+        {
+          "type": "crossref",
+          "url": "https://api.crossref.org/works/10.1088/1674-4926/41/11/110101",
+          "accessed": "2026-11-02"
+        }
+      ],
+      "scholar_urls": [],
+      "notes": [],
+      "authors": [
+        "Chi, Baoyong",
+        "Sun, Nan",
+        "Liu, Liyuan",
+        "Lu, Yan"
       ],
       "editors": [],
       "date_precision": "year",
@@ -4622,6 +4837,50 @@
         "Lu, Yan",
         "Maloberti, Franco",
         "Martins, Rui P."
+      ],
+      "editors": [],
+      "date_precision": "year",
+      "link_type": "doi"
+    },
+    {
+      "id": "yan-lu-384bc5d06de7",
+      "category": "Journal Articles",
+      "type": "article",
+      "title": "Analysis, Design and Control of an Integrated Three-Level Buck Converter under DCM Operation",
+      "author": "Zheng, Wen-Ming and Zeng, Wen-Liang and U, Chi-Wa and Lam, Chi-Seng and Lu, Yan and Sin, Sai-Weng and Wong, Man-Chung and Martins, Rui Paulo",
+      "editor": "",
+      "year": 2019,
+      "journal": "Journal of Circuits, Systems and Computers",
+      "booktitle": "",
+      "publisher": "World Scientific Pub Co Pte Ltd",
+      "volume": "29",
+      "number": "01",
+      "pages": "2050011",
+      "doi": "10.1142/s0218126620500115",
+      "url": "https://doi.org/10.1142/s0218126620500115",
+      "isbn": "",
+      "sources": [
+        {
+          "type": "cv",
+          "file": "Yan_LU_CV_202601.docx"
+        },
+        {
+          "type": "crossref",
+          "url": "https://api.crossref.org/works/10.1142/s0218126620500115",
+          "accessed": "2026-11-02"
+        }
+      ],
+      "scholar_urls": [],
+      "notes": [],
+      "authors": [
+        "Zheng, Wen-Ming",
+        "Zeng, Wen-Liang",
+        "U, Chi-Wa",
+        "Lam, Chi-Seng",
+        "Lu, Yan",
+        "Sin, Sai-Weng",
+        "Wong, Man-Chung",
+        "Martins, Rui Paulo"
       ],
       "editors": [],
       "date_precision": "year",
@@ -8995,6 +9254,47 @@
       "link_type": "doi"
     },
     {
+      "id": "yan-lu-2d70be2fc64e",
+      "category": "Conference Articles",
+      "type": "inproceedings",
+      "title": "Electromagnetic Energy Harvester with Inertial Rotary Structure for Human Motion Application at Ultra-Low Frequency",
+      "author": "Luo, Anxin and Zhang, Yulong and Xu, Weihan and Lu, Yan and Wang, Fei",
+      "editor": "",
+      "year": 2020,
+      "journal": "",
+      "booktitle": "2020 IEEE 33rd International Conference on Micro Electro Mechanical Systems (MEMS)",
+      "publisher": "IEEE",
+      "volume": "",
+      "number": "",
+      "pages": "536-539",
+      "doi": "10.1109/mems46641.2020.9056319",
+      "url": "https://doi.org/10.1109/mems46641.2020.9056319",
+      "isbn": "",
+      "sources": [
+        {
+          "type": "cv",
+          "file": "Yan_LU_CV_202601.docx"
+        },
+        {
+          "type": "crossref",
+          "url": "https://api.crossref.org/works/10.1109/mems46641.2020.9056319",
+          "accessed": "2026-11-02"
+        }
+      ],
+      "scholar_urls": [],
+      "notes": [],
+      "authors": [
+        "Luo, Anxin",
+        "Zhang, Yulong",
+        "Xu, Weihan",
+        "Lu, Yan",
+        "Wang, Fei"
+      ],
+      "editors": [],
+      "date_precision": "year",
+      "link_type": "doi"
+    },
+    {
       "id": "yan-lu-b41ba7cf734a",
       "category": "Conference Articles",
       "type": "inproceedings",
@@ -10467,6 +10767,49 @@
       "link_type": "doi"
     },
     {
+      "id": "yan-lu-874ef66df5e2",
+      "category": "Conference Articles",
+      "type": "inproceedings",
+      "title": "Efficient Wireless Power Transmission Technology Based on Above-CMOS Integrated (ACI) High Quality Inductors",
+      "author": "Raju, Salahuddin and Li, Xing and Lu, Yan and Tsui, Chi-Ying and Ki, Wing-Hung and Chan, Mansun and Yue, C. Patrick",
+      "editor": "",
+      "year": 2014,
+      "journal": "",
+      "booktitle": "2014 IEEE International Electron Devices Meeting",
+      "publisher": "IEEE",
+      "volume": "",
+      "number": "",
+      "pages": "12.4.1-12.4.4",
+      "doi": "10.1109/iedm.2014.7047038",
+      "url": "https://doi.org/10.1109/iedm.2014.7047038",
+      "isbn": "",
+      "sources": [
+        {
+          "type": "cv",
+          "file": "Yan_LU_CV_202601.docx"
+        },
+        {
+          "type": "crossref",
+          "url": "https://api.crossref.org/works/10.1109/iedm.2014.7047038",
+          "accessed": "2026-11-02"
+        }
+      ],
+      "scholar_urls": [],
+      "notes": [],
+      "authors": [
+        "Raju, Salahuddin",
+        "Li, Xing",
+        "Lu, Yan",
+        "Tsui, Chi-Ying",
+        "Ki, Wing-Hung",
+        "Chan, Mansun",
+        "Yue, C. Patrick"
+      ],
+      "editors": [],
+      "date_precision": "year",
+      "link_type": "doi"
+    },
+    {
       "id": "yan-lu-0f7045f177bf",
       "category": "Conference Articles",
       "type": "inproceedings",
@@ -10631,6 +10974,107 @@
       "editors": [],
       "date_precision": "year",
       "link_type": "doi"
+    },
+    {
+      "id": "yan-lu-ch1",
+      "category": "Book Chapters",
+      "type": "incollection",
+      "title": "Fully Integrated Switched-Capacitor Power Converters",
+      "authors": [
+        "Junmin Jiang",
+        "Yan Lu",
+        "Wing-Hung Ki",
+        "Rui P. Martins"
+      ],
+      "booktitle": "Analog and Mixed-Signal Circuits in Nanoscale CMOS",
+      "publisher": "Springer",
+      "year": 2023,
+      "pages": "253--280",
+      "doi": "10.1007/978-3-031-22231-3_7",
+      "url": "https://doi.org/10.1007/978-3-031-22231-3_7"
+    },
+    {
+      "id": "yan-lu-ch2",
+      "category": "Book Chapters",
+      "type": "incollection",
+      "title": "Hybrid Architectures and Controllers for Low-Dropout Regulators",
+      "authors": [
+        "Xiangyu Mao",
+        "Mo Huang",
+        "Yan Lu",
+        "Rui P. Martins"
+      ],
+      "booktitle": "Analog and Mixed-Signal Circuits in Nanoscale CMOS",
+      "publisher": "Springer",
+      "year": 2023,
+      "pages": "281--307",
+      "doi": "10.1007/978-3-031-22231-3_8",
+      "url": "https://doi.org/10.1007/978-3-031-22231-3_8"
+    },
+    {
+      "id": "yan-lu-ch3",
+      "category": "Book Chapters",
+      "type": "incollection",
+      "title": "Design of Low Standby Power Fully Integrated Voltage Regulators",
+      "authors": [
+        "Yan Lu",
+        "Rui P. Martins"
+      ],
+      "booktitle": "Low Power Circuits for Emerging Applications in Communications, Computing, and Sensing",
+      "publisher": "CRC Press",
+      "year": 2018,
+      "pages": "33--56",
+      "doi": "10.1201/9780429507564-2",
+      "url": "https://doi.org/10.1201/9780429507564-2"
+    },
+    {
+      "id": "yan-lu-ch4",
+      "category": "Book Chapters",
+      "type": "incollection",
+      "title": "Design of Low-Power Fast-Transient Analog and Digital Low-Dropout Regulators",
+      "authors": [
+        "Yan Lu"
+      ],
+      "booktitle": "Selected Topics in Power, RF, and Mixed-Signal ICs",
+      "publisher": "River Publishers",
+      "year": 2017,
+      "pages": "61--106",
+      "doi": "10.1201/9781003339434-3",
+      "url": "https://doi.org/10.1201/9781003339434-3"
+    },
+    {
+      "id": "yan-lu-ch5",
+      "category": "Book Chapters",
+      "type": "incollection",
+      "title": "Power Management Circuit Design for IoT Nodes",
+      "authors": [
+        "D. Brian Ma",
+        "Yan Lu"
+      ],
+      "booktitle": "Enabling the Internet of Things: From Integrated Circuits to Integrated Systems",
+      "publisher": "Springer",
+      "year": 2017,
+      "pages": "287--316",
+      "doi": "10.1007/978-3-319-51482-6_10",
+      "url": "https://doi.org/10.1007/978-3-319-51482-6_10"
+    },
+    {
+      "id": "yan-lu-ch6",
+      "category": "Book Chapters",
+      "type": "incollection",
+      "title": "Analysis and Design Strategy of On-Chip Charge Pumps for Micro-Power Energy Harvesting Applications",
+      "authors": [
+        "Wing-Hung Ki",
+        "Yan Lu",
+        "Feng Su",
+        "Chi-Ying Tsui"
+      ],
+      "booktitle": "VLSI-SoC: The Advanced Research for Systems on Chip",
+      "publisher": "Springer",
+      "year": 2012,
+      "pages": "158--186",
+      "doi": "10.1007/978-3-642-32770-4_10",
+      "url": "https://doi.org/10.1007/978-3-642-32770-4_10"
     }
   ]
 }

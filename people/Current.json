@@ -9,49 +9,171 @@
     },
     {
       "id": "postdoc",
-      "title": "Post-Doc Researcher",
+      "title": "Postdoc Researchers",
       "people": [
         "Kai Cui",
+        "Ashish Kumar Jha"
+      ]
+    },
+    {
+      "id": "visiting_postdoc",
+      "title": "Visiting Researchers",
+      "people": [
         "Shousheng Han",
         "Junwei Huang",
+        "Xiangan You",
         "Jing Wang"
       ]
     },
     {
       "id": "graduate",
-      "title": "Graduate Students",
+      "title": "PhD Students",
       "people": [
-        "Xiangan You",
+        "Han Wu",
         "Caiyu Tong",
-        "Zhongyao Zhu",
         "Dajun Zhou",
+        "Zhongyao Zhu",
         "Zhibang Song",
-        "Qingpeng Zou",
         "Jiwei Zou",
         "Shiyuan Wang",
         "Siyuan Zhang",
-        "Zhewen Yu",
-        "Wenjie Yang",
         "Zhiming He",
-        "Xue Guo"
+        "Naiqi Wang",
+        "Wenjie Yang",
+        "Zhewen Yu"
       ]
     },
     {
-      "id": "supervised_bachelor",
-      "title": "Supervised Bachelor Graduate Design",
-      "people": []
-    },
-    {
-      "id": "bachelor_visiting",
-      "title": "Visiting Researchers",
-      "people": []
-    },
-    {
-      "id": "staff",
-      "title": "Staff",
+      "id": "visiting_graduate",
+      "title": "Master Students",
       "people": [
-        "Siqin Kang"
+        "Qingpeng Zou",
+        "Xue Guo",
+        "Tingmu Wang"
       ]
     }
-  ]
+  ],
+  "member_details": {
+    "Kai Cui": {
+      "joined_year": 2025,
+      "joined_label": "Joined in 2025",
+      "qualification": "Ph.D., NPU"
+    },
+    "Ashish Kumar Jha": {
+      "joined_year": 2026,
+      "joined_label": "Joined in 2026",
+      "qualification": "Ph.D., IIT Kharagpur"
+    },
+    "Shousheng Han": {
+      "joined_year": 2022,
+      "joined_label": "Joined in 2022",
+      "qualification": "Ph.D., Tsinghua"
+    },
+    "Junwei Huang": {
+      "joined_year": 2024,
+      "joined_label": "Rejoined in 2024",
+      "qualification": "Ph.D., U. Macau"
+    },
+    "Jing Wang": {
+      "joined_year": 2025,
+      "joined_label": "Joined in 2025",
+      "qualification": "Ph.D., Fudan"
+    },
+    "Xiangan You": {
+      "joined_year": 2024,
+      "joined_label": "Joined in 2024",
+      "qualification": "",
+      "institution": "IME of the CAS"
+    },
+    "Naiqi Wang": {
+      "joined_year": 2026,
+      "joined_label": "Joined in 2026",
+      "qualification": "",
+      "institution": "Tsinghua University"
+    },
+    "Zhiming He": {
+      "joined_year": 2026,
+      "joined_label": "Joined in 2026",
+      "qualification": "",
+      "institution": "Tsinghua University"
+    },
+    "Zhewen Yu": {
+      "joined_year": 2026,
+      "joined_label": "Joined in 2026",
+      "qualification": "",
+      "institution": "Tsinghua University"
+    },
+    "Wenjie Yang": {
+      "joined_year": 2026,
+      "joined_label": "Joined in 2026",
+      "qualification": "",
+      "institution": "Tsinghua University"
+    },
+    "Siyuan Zhang": {
+      "joined_year": 2025,
+      "joined_label": "Joined in 2025",
+      "qualification": "",
+      "institution": "Tsinghua University"
+    },
+    "Shiyuan Wang": {
+      "joined_year": 2025,
+      "joined_label": "Joined in 2025",
+      "qualification": "",
+      "institution": "Tsinghua University"
+    },
+    "Jiwei Zou": {
+      "joined_year": 2024,
+      "joined_label": "Joined in 2024",
+      "qualification": "",
+      "institution": "Tsinghua University"
+    },
+    "Zhibang Song": {
+      "joined_year": 2024,
+      "joined_label": "Joined in 2024",
+      "qualification": "",
+      "institution": "University of Macau"
+    },
+    "Caiyu Tong": {
+      "joined_year": 2023,
+      "joined_label": "Joined in 2023",
+      "qualification": "",
+      "institution": "University of Macau"
+    },
+    "Dajun Zhou": {
+      "joined_year": 2023,
+      "joined_label": "Joined in 2023",
+      "qualification": "",
+      "institution": "University of Macau"
+    },
+    "Zhongyao Zhu": {
+      "joined_year": 2023,
+      "joined_label": "Joined in 2023",
+      "qualification": "",
+      "institution": "University of Macau"
+    },
+    "Han Wu": {
+      "joined_year": 2022,
+      "joined_label": "Joined in 2022",
+      "qualification": "",
+      "institution": "UM-SUSTech"
+    },
+    "Xue Guo": {
+      "joined_year": 2025,
+      "joined_label": "Joined in 2025",
+      "qualification": "",
+      "institution": "Tsinghua University"
+    },
+    "Qingpeng Zou": {
+      "joined_year": 2024,
+      "joined_label": "Joined in 2024",
+      "qualification": "",
+      "institution": "University of Macau"
+    },
+    "Tingmu Wang": {
+      "joined_year": 2025,
+      "joined_label": "Joined in 2025",
+      "qualification": "",
+      "institution": "Tsinghua University"
+    }
+  }
 }

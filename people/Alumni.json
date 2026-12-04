@@ -7,97 +7,120 @@
           "name": "Fangyu Mao",
           "role": "Ph.D.",
           "duration": "2020",
-          "destination": "Macao Post-Doctoral Fellowship, University of Macau, Macao"
+          "destination": "Macao Post-Doctoral Fellowship, U. Macau, Macao",
+          "university": "U. Macau"
         },
         {
           "name": "Xiaofei Li",
           "role": "Ph.D.",
           "duration": "2020",
-          "destination": "Post-Doc, Zhuhai UM Research Institute, Zhuhai"
+          "destination": "Post-Doc, Zhuhai UM Research Institute, Zhuhai",
+          "university": "U. Macau"
         },
         {
           "name": "Jie Lin",
           "role": "Ph.D.",
           "duration": "2020",
-          "destination": "Senior Engineer, HiSilicon, Shenzhen"
+          "destination": "Senior Engineer, HiSilicon, Shenzhen",
+          "university": "U. Macau"
         },
         {
           "name": "Anxin Luo",
           "role": "Ph.D.",
           "duration": "2021",
-          "destination": "Post-Doc, SUSTech, Shenzhen"
+          "destination": "Post-Doc, SUSTech, Shenzhen",
+          "university": "U. Macau"
         },
         {
           "name": "Guigang Cai",
           "role": "Ph.D.",
           "duration": "2021",
-          "destination": "Post-Doc, University of Macau, Macao"
+          "destination": "Post-Doc, U. Macau, Macao",
+          "university": "U. Macau"
         },
         {
           "name": "Xiangyu Mao",
           "role": "Ph.D.",
           "duration": "2022",
-          "destination": "Macao Post-Doctoral Fellowship, University of Macau, Macao"
+          "destination": "Macao Post-Doctoral Fellowship, U. Macau, Macao",
+          "university": "U. Macau"
         },
         {
           "name": "Xianglong Bai",
           "role": "Ph.D.",
           "duration": "2023",
-          "destination": "Post-Doc, SUSTech, Shenzhen"
+          "destination": "Post-Doc, SUSTech, Shenzhen",
+          "university": "U. Macau"
         },
         {
           "name": "Shuangxing Zhao",
           "role": "Ph.D.",
           "duration": "2024",
-          "destination": "“Future-Star” Engineer, Xiaomi, Shenzhen"
+          "destination": "“Future-Star” Engineer, Xiaomi, Shenzhen",
+          "university": "U. Macau"
         },
         {
           "name": "Tingxu Hu",
           "role": "Ph.D. (Co-Supervised)",
           "duration": "2024",
-          "destination": "Senior Engineer, Meraki-IC, Shenzhen"
+          "destination": "Senior Engineer, Meraki-IC, Shenzhen",
+          "university": "U. Macau"
         },
         {
           "name": "Junwei Huang",
           "role": "Ph.D. (Co-Supervised)",
           "duration": "2024",
-          "destination": "Post-Doc, University of Macau, Macao"
+          "destination": "Post-Doc, U. Macau, Macao",
+          "university": "U. Macau"
         },
         {
           "name": "Qiujin Chen",
           "role": "Ph.D. (Co-Supervised)",
           "duration": "2024",
-          "destination": "Post-Doc, University of Macau, Macao"
+          "destination": "Post-Doc, U. Macau, Macao",
+          "university": "U. Macau"
         },
         {
           "name": "Chenyu Huang",
           "role": "Ph.D.",
           "duration": "2024",
-          "destination": "Senior Engineer, Southchip, Shanghai"
+          "destination": "Senior Engineer, Southchip, Shanghai",
+          "university": "U. Macau"
         },
         {
           "name": "Yifan Jiang",
           "role": "Ph.D.",
           "duration": "2024",
-          "destination": "Senior Engineer, Xiaomi, Shanghai"
+          "destination": "Senior Engineer, Xiaomi, Shanghai",
+          "university": "U. Macau"
         },
         {
           "name": "Zhiguo Tong",
           "role": "Ph.D.",
           "duration": "2024",
-          "destination": "Post-Doc, University of Macau, Macao"
+          "destination": "Post-Doc, U. Macau, Macao",
+          "university": "U. Macau"
         },
         {
           "name": "Jiacheng Yang",
           "role": "Ph.D. (Co-Supervised)",
           "duration": "2025",
-          "destination": "Post-Doc, University of Macau, Macao"
+          "destination": "Post-Doc, U. Macau, Macao",
+          "university": "U. Macau"
         },
         {
           "name": "Yang Li",
           "role": "Ph.D.",
-          "duration": "2025",
-          "destination": "Senior Engineer, HiSilicon, Shanghai"
+          "duration": "2026",
+          "destination": "IC Design Engineer, CETC",
+          "university": "U. Macau"
+        },
+        {
+          "name": "Zanfeng Fang",
+          "role": "Ph.D.",
+          "duration": "2026",
+          "destination": "",
+          "university": "U. Macau"
         }
       ]
     },
@@ -108,163 +131,183 @@
           "name": "Haojuan Dai",
           "role": "MSc",
           "duration": "2016",
-          "destination": "IC Design Engineer, Solomon Systech, Shenzhen"
+          "destination": "IC Design Engineer, Solomon Systech, Shenzhen",
+          "university": "U. Macau"
         },
         {
           "name": "Ziyang Luo",
           "role": "MSc",
           "duration": "2017",
-          "destination": "Ph.D. student, University of Texas at Dallas, Texas, USA"
+          "destination": "PhD student, U. of Texas at Dallas, Texas, USA",
+          "university": "U. Macau"
         },
         {
           "name": "Cheng Li",
           "role": "MSc (Co-Supervised)",
           "duration": "2018",
-          "destination": "Ph.D. student, UC Davis, CA, USA"
+          "destination": "PhD student, UC Davis, CA, USA",
+          "university": "U. Macau"
         },
         {
           "name": "Yuanqing Huang",
           "role": "MSc",
           "duration": "2018",
-          "destination": "Ph.D. student, University of Texas at Dallas, Texas, USA"
+          "destination": "PhD student, U. of Texas at Dallas, Texas, USA",
+          "university": "U. Macau"
         },
         {
           "name": "Wenming Zheng",
           "role": "MSc (Co-Supervised)",
           "duration": "2018",
-          "destination": "Senior System Engineer, Injoinic, Zhuhai"
+          "destination": "Senior System Engineer, Injoinic, Zhuhai",
+          "university": "U. Macau"
         },
         {
           "name": "Lei Zhao",
           "role": "MSc",
           "duration": "2019",
-          "destination": "Ph.D. student, Iowa State University, Iowa, USA"
+          "destination": "PhD student, Iowa State U., Iowa, USA",
+          "university": "U. Macau"
         },
         {
           "name": "Yulun Wu",
           "role": "MSc",
           "duration": "2019",
-          "destination": "IC Design Engineer, Goodix, Shanghai"
+          "destination": "IC Design Engineer, Goodix, Shanghai",
+          "university": "U. Macau"
         },
         {
           "name": "Tai Zhang",
           "role": "MSc",
           "duration": "2020",
-          "destination": "IC Design Engineer, Thinkplus Semiconductor, Shenzhen"
+          "destination": "IC Design Engineer, Thinkplus Semiconductor, Shenzhen",
+          "university": "U. Macau"
         },
         {
           "name": "Han Yin",
           "role": "MSc",
           "duration": "2021",
-          "destination": "IC Design Engineer, Chipsea Tech, Shenzhen"
+          "destination": "IC Design Engineer, Chipsea Tech, Shenzhen",
+          "university": "U. Macau"
         },
         {
           "name": "Zixiao Lin",
           "role": "MSc",
           "duration": "2022",
-          "destination": "Ph.D. student, UC San Diego, CA, USA"
+          "destination": "PhD student, UC San Diego, CA, USA",
+          "university": "U. Macau"
         },
         {
           "name": "Shengnan Zhou",
           "role": "MSc",
           "duration": "2023",
-          "destination": "IC Design Engineer, Xiaomi Xuanjie, Shenzhen"
+          "destination": "IC Design Engineer, Xiaomi Xuanjie, Shenzhen",
+          "university": "U. Macau"
         },
         {
           "name": "Sijian Wu",
           "role": "MSc",
           "duration": "2024",
-          "destination": "Civil Servant, Baiyun District, Guangzhou"
+          "destination": "Civil Servant, Baiyun District, Guangzhou",
+          "university": "U. Macau"
         },
         {
           "name": "Ziang Ran",
           "role": "MSc",
           "duration": "2024",
-          "destination": "IC Design Engineer, Akrostar, Xi’an"
+          "destination": "IC Design Engineer, Akrostar, Xi’an",
+          "university": "U. Macau"
         },
         {
           "name": "Nan Shi",
-          "role": "M.Phil.",
+          "role": "MSc",
           "duration": "2024",
-          "destination": "System Design Engineer, SIGLENT, Shenzhen"
+          "destination": "System Design Engineer, SIGLENT, Shenzhen",
+          "university": "U. Macau"
         },
         {
           "name": "Ruiyuan Chen",
           "role": "MSc",
           "duration": "2024",
-          "destination": "IC Design Engineer, CE Research Institute, Chongqing"
+          "destination": "IC Design Engineer, CE Research Institute, Chongqing",
+          "university": "U. Macau"
         },
         {
           "name": "Linzhi Xie",
           "role": "MSc",
           "duration": "2024",
-          "destination": "Analog IC Design Engineer, AP Memory, Hangzhou"
+          "destination": "Analog IC Design Engineer, AP Memory, Hangzhou",
+          "university": "U. Macau"
         },
         {
           "name": "Xiaoyan Zhao",
           "role": "MSc",
           "duration": "2025",
-          "destination": "IC Design Engineer, Artmemtech, Zhuhai"
+          "destination": "IC Design Engineer, Artmemtech, Zhuhai",
+          "university": "U. Macau"
         },
         {
           "name": "Fucong Luo",
           "role": "M.Phil.",
           "duration": "2025",
-          "destination": "Analog IC Design Engineer, Lowpower Semiconductor, Chengdu"
+          "destination": "IC Design Engineer, LowPowerSemi, Chengdu",
+          "university": "U. Macau"
         },
         {
           "name": "Fei Song",
           "role": "M.Phil.",
           "duration": "2025",
-          "destination": "Ph.D. student, Columbia University, New York, USA"
-        },
-        {
-          "name": "Chengyi Zhou",
-          "role": "MSc",
-          "duration": "2025",
-          "destination": ""
+          "destination": "Research Assistant, Tsinghua University, Beijing",
+          "university": "U. Macau"
         },
         {
           "name": "Zhengnan Xu",
           "role": "MSc",
           "duration": "2025",
-          "destination": ""
+          "destination": "IC Design Engineer, Akrostar, Shanghai",
+          "university": "U. Macau"
         },
         {
           "name": "Xueyao Zhou",
           "role": "MSc",
           "duration": "2025",
-          "destination": ""
-        },
-        {
-          "name": "Chengkai Wu",
-          "role": "MSc",
-          "duration": "2025",
-          "destination": ""
+          "destination": "IC Design Engineer, Akrostar, Shanghai",
+          "university": "U. Macau"
         },
         {
           "name": "Yasi Hu",
           "role": "MSc",
           "duration": "2025",
-          "destination": ""
+          "destination": "IC Design Engineer, LowPowerSemi, Shenzhen",
+          "university": "U. Macau"
         },
         {
           "name": "Jinshuo Xu",
           "role": "M.Phil.",
           "duration": "2026",
-          "destination": "Ph.D. student, The Hong Kong University of Science and Technology, Hong Kong"
+          "destination": "PhD Student, HKUST, Hong Kong",
+          "university": "U. Macau"
         },
         {
           "name": "Zhewen Yu",
           "role": "M.Phil.",
           "duration": "2026",
-          "destination": "Ph.D. student, Tsinghua University, Beijing"
+          "destination": "PhD Student, Tsinghua University, Beijing",
+          "university": "U. Macau"
         },
         {
           "name": "Wenjie Yang",
           "role": "M.Phil.",
           "duration": "2026",
-          "destination": "Ph.D. student, Tsinghua University, Beijing"
+          "destination": "PhD Student, Tsinghua University, Beijing",
+          "university": "U. Macau"
+        },
+        {
+          "name": "Zhiming He",
+          "role": "MSc",
+          "duration": "2026",
+          "destination": "PhD Student, Tsinghua University, Beijing",
+          "university": "U. Macau"
         }
       ]
     },
@@ -287,37 +330,37 @@
           "name": "Hesheng Lin",
           "role": "Research Assistant",
           "duration": "Aug. 2016 - Jun. 2017",
-          "destination": "IMEC, Leuven, Belgium, Ph.D. student"
+          "destination": "IMEC, Leuven, Belgium, PhD student"
         },
         {
           "name": "Xiaofei Ma",
           "role": "Research Assistant",
           "duration": "Jul. 2016 - Dec. 2017",
-          "destination": "HKUST, Hong Kong, Ph.D. student"
+          "destination": "HKUST, Hong Kong, PhD student"
         },
         {
           "name": "Yerzhan Mustafa",
           "role": "Research Assistant",
           "duration": "June 2018- July 2018",
-          "destination": "University of Rochester, NY, USA, Ph.D. student"
+          "destination": "University of Rochester, NY, USA, PhD student"
         },
         {
           "name": "Chuang Wang",
           "role": "Post-Doc",
           "duration": "Jan. 2019 - Nov. 2021",
-          "destination": "Beijing University Of Posts and Telecommunications, Beijing, Associate Professor"
+          "destination": "BUPT, Beijing, Associate Professor"
         },
         {
           "name": "Wenliang Zeng",
           "role": "Post-Doc (Co-Supervised)",
           "duration": "Jan. 2021 - Oct. 2022",
-          "destination": "University of Macau, Assistant Professor"
+          "destination": "U. Macau, Research Asst. Professor"
         },
         {
           "name": "Yuanfei Wang",
           "role": "Post-Doc (Co-Supervised)",
           "duration": "Jan. 2021 - Oct. 2022",
-          "destination": "University of Macau, Post-Doc"
+          "destination": "U. Macau, Post-Doc"
         },
         {
           "name": "Xiaofei Li",
@@ -329,7 +372,7 @@
           "name": "Guigang Cai",
           "role": "Post-Doc",
           "duration": "Dec. 2021 - July 2023",
-          "destination": "HKUST Guangzhou, Guangzhou, Assistant Professor"
+          "destination": "HKUST (Guangzhou), Guangzhou, Assistant Professor"
         },
         {
           "name": "Fangyu Mao",
@@ -347,54 +390,13 @@
           "name": "Xiangyu Mao",
           "role": "Post-Doc",
           "duration": "Oct. 2022 - Nov. 2024",
-          "destination": "University of Electronic Science and Technology of China, Chengdu, Full Professor"
+          "destination": "UESTC, Chengdu, Full Professor"
         },
         {
           "name": "Zhiguo Tong",
           "role": "Post-Doc",
           "duration": "Dec. 2024 - Sep. 2025",
-          "destination": "University of Pennsylvania, PA, USA, Post-Doc"
-        }
-      ]
-    },
-    {
-      "title": "Final-Year Project Undergraduate Students (First Employment)",
-      "people": [
-        {
-          "name": "Zonghao Liu",
-          "role": "Undergraduate",
-          "duration": "2024-2025",
-          "destination": "Ph.D. student, University of Macau, Macao"
-        },
-        {
-          "name": "Naiqi Wang",
-          "role": "Undergraduate",
-          "duration": "",
-          "destination": ""
-        },
-        {
-          "name": "Guozhi Li",
-          "role": "Undergraduate",
-          "duration": "",
-          "destination": ""
-        },
-        {
-          "name": "Yusen Wang",
-          "role": "Undergraduate",
-          "duration": "",
-          "destination": ""
-        },
-        {
-          "name": "Zhongyi Wen",
-          "role": "Undergraduate",
-          "duration": "",
-          "destination": ""
-        },
-        {
-          "name": "Luoxin Li",
-          "role": "Undergraduate (Co-Supervised)",
-          "duration": "",
-          "destination": ""
+          "destination": "BUAA, Beijing, Full Professor"
         }
       ]
     }

@@ -5,10 +5,10 @@
   "email": "",
   "website": "https://jwhuang-power.github.io/",
   "linkedin": "https://www.linkedin.com/in/junwei-huang-34828327b",
-  "research_interests": [
+  "research_interests": [ "Power management integrated circuits, Integrated voltage regulators, and Hybrid converters with high efficiency, high power density, and fast transient response"
 
   ],
   "introduction": [
-    "Junwei Huang is a visiting postdoctoral researcher in the Department of Electrical Engineering and Computer Sciences at the University of California, Berkeley, advised by Prof. Robert Pilawa-Podgurski. He is also a Postdoctoral Fellow at the Institute of Microelectronics, University of Macau, where he is advised by Prof. Rui P. Martins and collaborates with Prof. Yan Lu (Tsinghua University). He received his B.Eng. degree in Microelectronics from the University of Electronic Science and Technology of China (UESTC), Chengdu, in 2018, and his Ph.D. degree from the State Key Laboratory of Analog and Mixed-Signal VLSI (AMSV), University of Macau, in 2024. His research interests include power-management ICs, particularly high-voltage-conversion-ratio DC–DC converters and highly integrated on-chip and in-package voltage regulators with high current density, high efficiency, and fast transient response for next-generation computing systems."
+    "Junwei Huang received the B.Eng. degree in Microelectronics from the University of Electronic Science and Technology of China (UESTC), Chengdu, China, in 2018, and the Ph.D. degree in Electrical and Computer Engineering from the University of Macau, Macau, China, in 2024. From 2024 to 2026, he was with the Institute of Microelectronics, University of Macau, as a Postdoctoral Fellow. Since 2025, he has been with the Department of Electrical Engineering and Computer Sciences, University of California, Berkeley, CA, USA, as a Visiting Postdoctoral Researcher and then a Postdoctoral Scholar, and is also a Bakar Innovation Fellow. His research interests include the design of power management integrated circuits (PMICs), integrated voltage regulators (IVRs), and hybrid converters with high efficiency, high power density, and fast transient response."
   ]
 }
