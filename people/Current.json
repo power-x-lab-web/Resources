@@ -175,5 +175,83 @@
       "qualification": "",
       "institution": "Tsinghua University"
     }
+  },
+  "photo_framing": {
+    "Kai Cui": {
+      "scale": 1
+    },
+    "Ashish Kumar Jha": {
+      "offset_y": 6.5,
+      "background": "#5291e1"
+    },
+    "Shousheng Han": {
+      "scale": 1
+    },
+    "Junwei Huang": {
+      "position_y": 70
+    },
+    "Xiangan You": {
+      "scale": 0.94,
+      "offset_y": 5.5,
+      "background": "#fdfdfd"
+    },
+    "Jing Wang": {
+      "scale": 1.03
+    },
+    "Han Wu": {
+      "position_y": 0
+    },
+    "Caiyu Tong": {
+      "scale": 1.26,
+      "offset_x": -2,
+      "offset_y": -2
+    },
+    "Dajun Zhou": {
+      "position_y": 0,
+      "offset_y": 2
+    },
+    "Zhongyao Zhu": {
+      "scale": 0.93,
+      "offset_y": 8.5
+    },
+    "Zhibang Song": {
+      "offset_y": 4
+    },
+    "Jiwei Zou": {
+      "offset_y": 1.5
+    },
+    "Shiyuan Wang": {
+      "offset_y": 5.5
+    },
+    "Siyuan Zhang": {
+      "scale": 1
+    },
+    "Zhiming He": {
+      "scale": 0.94,
+      "position_y": 0,
+      "offset_y": 8.6
+    },
+    "Naiqi Wang": {
+      "scale": 0.96,
+      "offset_y": 9.5,
+      "background": "#fefefe"
+    },
+    "Wenjie Yang": {
+      "scale": 1
+    },
+    "Zhewen Yu": {
+      "scale": 0.97,
+      "offset_y": 4
+    },
+    "Qingpeng Zou": {
+      "scale": 1
+    },
+    "Xue Guo": {
+      "offset_y": 4,
+      "background": "#fffff9"
+    },
+    "Tingmu Wang": {
+      "scale": 1
+    }
   }
 }

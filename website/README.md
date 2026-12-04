@@ -11,3 +11,12 @@ Build with Hugo extended 0.159.2. No original D: drive folders are required.
 Commit and push this Resources repository first, then update and push the main
 repository's Resources submodule pointer. Both repositories are needed to restore
 the website. The main repository README contains the complete recovery steps.
+
+Current-member portrait framing is stored in `people/Current.json` under
+`photo_framing`, keyed by member name. The website displays these portraits in
+3:4 frames without changing the source photos. `scale` controls size (1 is the
+default), `position_y` controls the crop anchor (0 top, 50 center, 100 bottom),
+and `offset_x` / `offset_y` move the photo by a percentage of its frame. A hex
+`background` color can match a photo's background when adding headroom.
+The current settings use Siyuan Zhang as the visual reference. Yan Lu's PI
+portrait and alumni detail portraits use their existing independent layouts.
